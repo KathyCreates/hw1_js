@@ -17,17 +17,30 @@ console.log('JS #1. Домашнє завдання. Основи JavaScript: П
 // ім'я змінної: myArr (тип array), значення: [1, 2, 3, 4, 5]
 // ім'я змінної: myObj (тип object), значення: {first: 'First Name', last: 'Last Name'}
 
+var myNum = 10;
+var myStr = 'some string';
+var myBool = true;
+var myArr = [1, 2, 3, 4, 5];
+var myObj = { first: 'First Name', last: 'Last Name' };
+
+console.log('myNum: ', myNum);
+console.log('myStr: ', myStr);
+console.log('myBool: ', myBool);
+console.log('myArr: ', myArr);
+console.log('myObj: ', myObj);
 
 /*
  * Завдання #2
  *
- * Відформатуйте ціле число, яке зберігається в змінній myNum, 
+ * Відформатуйте ціле число, яке зберігається в змінній myNum,
  * щоб отримати результат з 2 знаками після коми.
  * Результат збережіть у змінній decimal2.
  */
 
 // ім'я змінної: decimal2, містить число myNum з 2 знаками після коми
 
+var decimal2 = myNum.toFixed(2);
+console.log('decimal2: ', decimal2);
 
 /*
  * Завдання #3
@@ -37,3 +50,7 @@ console.log('JS #1. Домашнє завдання. Основи JavaScript: П
  */
 
 // ім'я змінної: myBigInt (тип BigInt), початкове значення: 123n, потім збільшене на 1n
+
+var myBigInt = 123n;
+myBigInt += 1n;
+console.log('myBigInt: ', myBigInt);
